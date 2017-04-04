@@ -1,6 +1,6 @@
-TICKET MACHINE - INSPEÇÃO
+        TICKET MACHINE - INSPEÇÃO
 
-1	Engenharia de Requisitos
+	Engenharia de Requisitos
 
 As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
 
@@ -26,13 +26,13 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 ![](https://github.com/lucaslimasp/imagens/blob/master/imagens/1.3.2b.png)
 	
-1.4	Protótipos
+	Protótipos
 
 1.4.1	Tela principal
 
 ![](https://github.com/lucaslimasp/imagens/blob/master/imagens/1.4.1.png)
 
-2	Projeto Orientado a Objetos
+	Projeto Orientado a Objetos
 
 2.1	Diagrama de Classes Principal
 
@@ -57,13 +57,13 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
 
-3	Inspeção
+	Inspeção
 
 Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela abaixo) e quanto à severidade (baixa/média/alta).
 
 ![](https://github.com/lucaslimasp/imagens/blob/master/imagens/3.png)
 
-4	Referências
+	Referências
 
 Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspeção de Software. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil.
 Jones, C., 2009. Software Engineering Best Practices, McGraw-Hill Inc., New York, USA.
